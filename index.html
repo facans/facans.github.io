@@ -7,7 +7,12 @@
   <title>Siti Faikoh - Portofolio Profesional</title>
   <meta name="description" content="Portofolio resmi Siti Faikoh - Kepala Toko (Store Manager), Operasional Ritel & Layanan Keuangan Mikro." />
   
-  <!-- FontAwesome & Google Fonts -->
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   
   <!-- Embedded Style for Clean Purple Theme & High Performance -->
@@ -48,8 +53,12 @@
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; font-family: 'Inter', sans-serif; background-color: var(--bg-main); color: var(--text-main); }
-    body { min-height: 100vh; line-height: 1.6; background-color: var(--bg-main); }
+    html { scroll-behavior: smooth; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background-color: var(--bg-main); color: var(--text-main); }
+    body { min-height: 100vh; line-height: 1.65; background-color: var(--bg-main); font-weight: 400; }
+
+    h1, h2, h3, .logo, .profile-name, .hero-headline {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
 
     /* Header Navbar */
     header { 
@@ -517,7 +526,15 @@
       .hero { grid-template-columns: 1fr; gap: 2rem; text-align: center; } 
       .badge-pill { align-self: center; } 
       .hero-actions { justify-content: center; } 
-      .hero-headline { font-size: 2rem; } 
+      .hero-headline { font-size: 1.85rem; line-height: 1.3; } 
+      .section-title { font-size: 1.35rem; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-headline { font-size: 1.55rem; line-height: 1.35; }
+      .profile-name { font-size: 1.35rem; }
+      .section-title { font-size: 1.25rem; }
+      .timeline-role { font-size: 1rem; }
     }
 
     @media (max-width: 900px) {
@@ -643,7 +660,7 @@
           <div class="timeline-card">
             <div class="timeline-meta">
               <h3 class="timeline-role">Kepala Toko (Store Manager)</h3>
-              <span class="timeline-period">Okt 2025 – Jan 2026</span>
+              <span class="timeline-period">Okt 2024 – Jan 2026</span>
             </div>
             <div class="timeline-company"><i class="fa-solid fa-store"></i> PT Laskar Buah Corp</div>
             <ul class="timeline-bullets">
@@ -661,7 +678,7 @@
           <div class="timeline-card">
             <div class="timeline-meta">
               <h3 class="timeline-role">Kasir (Cashier)</h3>
-              <span class="timeline-period">Apr 2024 – Sep 2025</span>
+              <span class="timeline-period">Apr 2024 – Sep 2024</span>
             </div>
             <div class="timeline-company"><i class="fa-solid fa-cash-register"></i> PT Laskar Buah Corp</div>
             <ul class="timeline-bullets">
