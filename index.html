@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siti Faikoh - Portofolio Profesional</title>
+  <meta name="description" content="Portofolio resmi Siti Faikoh - Kepala Toko (Store Manager), Operasional Ritel & Layanan Keuangan Mikro." />
+  
+  <!-- FontAwesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Embedded Style for Clean Purple Theme & High Performance -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+    :root {
+      --bg-main: #f6f0f8;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f1e6f3;
+      --bg-subtle: #efe3f1;
+      --border-color: rgba(122, 73, 136, 0.16);
+      --border-hover: rgba(122, 73, 136, 0.36);
+      
+      --primary: #7a4988;
+      --primary-light: #8e589e;
+      --primary-bg: rgba(122, 73, 136, 0.10);
+      --primary-border: rgba(122, 73, 136, 0.25);
+      
+      --accent: #61346d;
+      --accent-light: #9d68ab;
+      --accent-bg: rgba(122, 73, 136, 0.10);
+      
+      --text-main: #231228;
+      --text-secondary: #472b50;
+      --text-muted: #6b4c75;
+      --text-dim: #9471a0;
+      
+      --shadow-sm: 0 2px 8px rgba(122, 73, 136, 0.05);
+      --shadow-md: 0 4px 18px rgba(122, 73, 136, 0.10);
+      --shadow-lg: 0 12px 32px rgba(122, 73, 136, 0.15);
+      
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-full: 9999px;
+      --transition: all 0.25s ease;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-family: 'Inter', sans-serif; background-color: var(--bg-main); color: var(--text-main); }
+    body { min-height: 100vh; line-height: 1.6; background-color: var(--bg-main); }
+
+    /* Header Navbar */
+    header { 
+      position: sticky; 
+      top: 0; 
+      z-index: 100; 
+      background: rgba(252, 250, 255, 0.92); 
+      border-bottom: 1px solid var(--border-color); 
+      backdrop-filter: blur(12px); 
+      -webkit-backdrop-filter: blur(12px); 
+    }
+    
+    .nav-container { 
+      max-width: 1140px; 
+      margin: 0 auto; 
+      padding: 0.85rem 1.5rem; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+    }
+    
+    .logo { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1.3rem; 
+      font-weight: 700; 
+      color: var(--primary); 
+      text-decoration: none; 
+      letter-spacing: -0.3px; 
+    }
+    
+    .nav-links { 
+      display: flex; 
+      align-items: center; 
+      gap: 1.6rem; 
+      list-style: none; 
+    }
+    
+    .nav-links a { 
+      color: var(--text-muted); 
+      text-decoration: none; 
+      font-weight: 500; 
+      font-size: 0.9rem; 
+      transition: var(--transition); 
+    }
+    
+    .nav-links a:hover { 
+      color: var(--primary); 
+    }
+    
+    .nav-cta { 
+      padding: 0.45rem 1rem; 
+      border-radius: var(--radius-sm); 
+      background: var(--primary); 
+      color: #ffffff !important; 
+      font-weight: 600 !important; 
+      transition: var(--transition); 
+      text-decoration: none; 
+      display: inline-flex; 
+      align-items: center; 
+      gap: 0.35rem; 
+      font-size: 0.85rem; 
+      box-shadow: 0 2px 8px rgba(124, 58, 237, 0.25); 
+    }
+    
+    .nav-cta:hover { 
+      background: var(--primary-light); 
+      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.35); 
+    }
+    
+    .mobile-menu-btn { 
+      display: none; 
+      background: var(--bg-card); 
+      border: 1px solid var(--border-color); 
+      color: var(--text-secondary); 
+      padding: 0.45rem 0.7rem; 
+      border-radius: var(--radius-sm); 
+      font-size: 1.1rem; 
+      cursor: pointer; 
+      transition: var(--transition); 
+      box-shadow: var(--shadow-sm); 
+    }
+    
+    .mobile-menu-btn:hover { 
+      background: var(--bg-card-hover); 
+      color: var(--primary); 
+      border-color: var(--primary-border); 
+    }
+
+    /* Container & Layout */
+    .container { max-width: 1140px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+
+    /* Hero Section */
+    .hero { 
+      display: grid; 
+      grid-template-columns: 320px 1fr; 
+      gap: 3rem; 
+      align-items: center; 
+      margin-bottom: 4rem; 
+      padding-top: 1rem; 
+    }
+    
+    .profile-card { 
+      background: linear-gradient(145deg, #ffffff 0%, var(--bg-subtle) 100%); 
+      border: 1px solid var(--border-color); 
+      border-radius: var(--radius-lg); 
+      padding: 2rem; 
+      text-align: center; 
+      box-shadow: var(--shadow-md); 
+      transition: var(--transition); 
+    }
+    
+    .profile-card:hover { 
+      box-shadow: var(--shadow-lg); 
+      border-color: var(--border-hover); 
+    }
+    
+    .profile-img-wrap { 
+      width: 140px; 
+      height: 140px; 
+      margin: 0 auto 1.2rem auto; 
+      border-radius: 50%; 
+      border: 3px solid var(--primary); 
+      overflow: hidden; 
+      box-shadow: 0 0 0 4px var(--primary-bg); 
+    }
+    
+    .profile-img { 
+      width: 100%; 
+      height: 100%; 
+      object-fit: cover; 
+      background: var(--bg-subtle); 
+    }
+    
+    .profile-name { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1.5rem; 
+      font-weight: 800; 
+      color: var(--text-main); 
+      margin-bottom: 0.25rem; 
+    }
+    
+    .profile-title { 
+      color: var(--primary); 
+      font-size: 0.88rem; 
+      font-weight: 600; 
+      margin-bottom: 1.2rem; 
+    }
+    
+    .contact-list { 
+      list-style: none; 
+      text-align: left; 
+      display: flex; 
+      flex-direction: column; 
+      gap: 0.75rem; 
+      font-size: 0.85rem; 
+      border-top: 1px solid var(--border-color); 
+      padding-top: 1.2rem; 
+    }
+    
+    .contact-item { 
+      display: flex; 
+      align-items: center; 
+      gap: 0.75rem; 
+      color: var(--text-muted); 
+    }
+    
+    .contact-item i { 
+      color: var(--primary); 
+      width: 18px; 
+      text-align: center; 
+      font-size: 0.95rem; 
+    }
+    
+    .contact-item a { 
+      color: var(--text-muted); 
+      text-decoration: none; 
+      transition: var(--transition); 
+    }
+    
+    .contact-item a:hover { 
+      color: var(--primary); 
+    }
+    
+    .hero-content { display: flex; flex-direction: column; gap: 1.1rem; }
+    
+    .badge-pill { 
+      align-self: flex-start; 
+      padding: 0.35rem 0.9rem; 
+      border-radius: var(--radius-full); 
+      background: var(--primary-bg); 
+      border: 1px solid var(--primary-border); 
+      color: var(--primary); 
+      font-size: 0.82rem; 
+      font-weight: 600; 
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    .hero-headline { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 2.3rem; 
+      font-weight: 800; 
+      line-height: 1.25; 
+      color: var(--text-main); 
+      letter-spacing: -0.5px; 
+    }
+    
+    .hero-headline span { 
+      color: var(--primary);
+    }
+    
+    .hero-bio { 
+      font-size: 0.98rem; 
+      color: var(--text-muted); 
+      line-height: 1.7; 
+    }
+    
+    .hero-actions { display: flex; gap: 0.8rem; margin-top: 0.6rem; flex-wrap: wrap; }
+    
+    .btn { 
+      display: inline-flex; 
+      align-items: center; 
+      gap: 0.45rem; 
+      padding: 0.65rem 1.3rem; 
+      border-radius: var(--radius-sm); 
+      font-weight: 600; 
+      font-size: 0.88rem; 
+      text-decoration: none; 
+      transition: var(--transition); 
+      cursor: pointer; 
+    }
+    
+    .btn-primary { 
+      background: var(--primary); 
+      color: #ffffff; 
+      box-shadow: 0 2px 8px rgba(124, 58, 237, 0.25); 
+    }
+    
+    .btn-primary:hover { 
+      background: var(--accent); 
+      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.35); 
+    }
+    
+    .btn-outline { 
+      background: var(--bg-card); 
+      color: var(--text-secondary); 
+      border: 1px solid var(--border-color); 
+      box-shadow: var(--shadow-sm); 
+    }
+    
+    .btn-outline:hover { 
+      background: var(--bg-card-hover); 
+      border-color: var(--border-hover); 
+      color: var(--primary);
+    }
+
+    /* Section Styling */
+    .section { margin-bottom: 4rem; scroll-margin-top: 90px; }
+    
+    .section-header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem; }
+    
+    .section-title { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1.6rem; 
+      font-weight: 700; 
+      display: flex; 
+      align-items: center; 
+      gap: 0.6rem; 
+      color: var(--text-main); 
+    }
+    
+    .section-title i { color: var(--primary); }
+    
+    .section-subtitle { color: var(--text-muted); font-size: 0.92rem; margin-top: 0.25rem; }
+
+    /* Timeline Section */
+    .timeline { position: relative; padding-left: 1.5rem; border-left: 2px solid var(--border-color); }
+    
+    .timeline-item { position: relative; margin-bottom: 1.5rem; }
+    .timeline-item:last-child { margin-bottom: 0; }
+    
+    .timeline-dot { 
+      position: absolute; 
+      left: -1.5rem; 
+      top: 6px; 
+      transform: translateX(-50%); 
+      width: 12px; 
+      height: 12px; 
+      border-radius: 50%; 
+      background: var(--primary); 
+      border: 2px solid var(--bg-main); 
+      box-shadow: 0 0 0 3px var(--primary-bg); 
+    }
+    
+    .timeline-card { 
+      background: var(--bg-card); 
+      border: 1px solid var(--border-color); 
+      border-radius: var(--radius-md); 
+      padding: 1.5rem; 
+      transition: var(--transition); 
+      box-shadow: var(--shadow-sm); 
+    }
+    
+    .timeline-card:hover { 
+      border-color: var(--border-hover); 
+      box-shadow: var(--shadow-md); 
+    }
+    
+    .timeline-meta { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      margin-bottom: 0.5rem; 
+      flex-wrap: wrap; 
+      gap: 0.5rem; 
+    }
+    
+    .timeline-role { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1.1rem; 
+      font-weight: 700; 
+      color: var(--text-main); 
+    }
+    
+    .timeline-period { 
+      font-size: 0.78rem; 
+      padding: 0.2rem 0.65rem; 
+      border-radius: var(--radius-full); 
+      background: var(--primary-bg); 
+      color: var(--primary); 
+      font-weight: 600; 
+    }
+    
+    .timeline-company { 
+      font-size: 0.92rem; 
+      color: var(--primary); 
+      font-weight: 600; 
+      margin-bottom: 0.75rem; 
+      display: flex; 
+      align-items: center; 
+      gap: 0.4rem; 
+    }
+    
+    .timeline-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+    
+    .timeline-bullets li { 
+      color: var(--text-muted); 
+      font-size: 0.88rem; 
+      position: relative; 
+      padding-left: 1.1rem; 
+    }
+    
+    .timeline-bullets li::before { 
+      content: '•'; 
+      position: absolute; 
+      left: 0; 
+      color: var(--primary); 
+      font-weight: 700; 
+    }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.2rem; }
+
+    .skills-group { 
+      background: var(--bg-card); 
+      border: 1px solid var(--border-color); 
+      border-radius: var(--radius-md); 
+      padding: 1.5rem; 
+      box-shadow: var(--shadow-sm); 
+      transition: var(--transition);
+    }
+    
+    .skills-group:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    .skills-category { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1rem; 
+      font-weight: 700; 
+      color: var(--primary); 
+      margin-bottom: 0.9rem; 
+      display: flex; 
+      align-items: center; 
+      gap: 0.5rem; 
+    }
+
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+    .skill-chip { 
+      display: inline-flex; 
+      align-items: center; 
+      gap: 0.35rem; 
+      padding: 0.35rem 0.7rem; 
+      border-radius: var(--radius-sm); 
+      background: var(--bg-subtle); 
+      border: 1px solid var(--border-color); 
+      font-size: 0.83rem; 
+      color: var(--text-secondary); 
+      transition: var(--transition); 
+    }
+
+    .skill-chip:hover { 
+      border-color: var(--primary-border); 
+      background: var(--primary-bg); 
+      color: var(--primary); 
+    }
+
+    .edu-card { 
+      background: var(--bg-card); 
+      border: 1px solid var(--border-color); 
+      border-radius: var(--radius-md); 
+      padding: 1.5rem; 
+      display: flex; 
+      gap: 1rem; 
+      align-items: flex-start; 
+      box-shadow: var(--shadow-sm); 
+      transition: var(--transition);
+    }
+    
+    .edu-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    .edu-icon { 
+      width: 44px; 
+      height: 44px; 
+      border-radius: var(--radius-sm); 
+      background: var(--primary-bg); 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      color: var(--primary); 
+      font-size: 1.2rem; 
+      flex-shrink: 0; 
+    }
+
+    .edu-title { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      font-size: 1.05rem; 
+      font-weight: 700; 
+      color: var(--text-main); 
+    }
+
+    .edu-inst { color: var(--text-muted); font-size: 0.85rem; margin: 0.15rem 0; }
+    .edu-year { color: var(--primary); font-size: 0.8rem; font-weight: 600; }
+
+    /* Footer */
+    footer { 
+      border-top: 1px solid var(--border-color); 
+      padding: 2.5rem 0; 
+      text-align: center; 
+      color: var(--text-dim); 
+      font-size: 0.85rem; 
+      background: var(--bg-card); 
+    }
+    
+    footer a { color: var(--primary); text-decoration: none; }
+
+    /* Responsive */
+    @media (max-width: 992px) { 
+      .hero { grid-template-columns: 1fr; gap: 2rem; text-align: center; } 
+      .badge-pill { align-self: center; } 
+      .hero-actions { justify-content: center; } 
+      .hero-headline { font-size: 2rem; } 
+    }
+
+    @media (max-width: 900px) {
+      .mobile-menu-btn { display: inline-flex !important; align-items: center; justify-content: center; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: 0 10px 25px rgba(122, 73, 136, 0.1);
+        flex-direction: column;
+        padding: 1.2rem 1.5rem;
+        gap: 1rem;
+        align-items: flex-start;
+        z-index: 1000;
+      }
+      .nav-links.show { display: flex !important; }
+      .nav-links li { width: 100%; }
+      .nav-links a { display: block; padding: 0.5rem 0; font-size: 1rem; width: 100%; border-bottom: 1px solid rgba(0, 0, 0, 0.04); }
+      .nav-links a:last-child { border-bottom: none; }
+      .nav-cta { display: inline-flex !important; justify-content: center; margin-top: 0.5rem; width: 100%; text-align: center; }
+      .nav-container { padding: 0.7rem 1rem; position: relative; } 
+      .container { padding: 1.5rem 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Siti Faikoh</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#organization">Organisasi</a></li>
+        <li><a href="#education">Pendidikan</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li>
+          <a href="#contact" class="nav-cta">
+            <i class="fa-solid fa-paper-plane"></i> Hubungi Saya
+          </a>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <div class="profile-card">
+        <div class="profile-img-wrap">
+          <img src="profile.jpg" alt="Siti Faikoh" class="profile-img" />
+        </div>
+        <h2 class="profile-name">Siti Faikoh</h2>
+        <p class="profile-title">Manajemen Operasional Ritel & Keuangan Mikro</p>
+        
+        <ul class="contact-list">
+          <li class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="https://wa.me/6285602301959" target="_blank">085602301959</a>
+          </li>
+          <li class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:faikohlf066@gmail.com">faikohlf066@gmail.com</a>
+          </li>
+          <li class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Rembang, Jawa Tengah</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-content">
+        <span class="badge-pill">
+          <i class="fa-solid fa-circle-check"></i> Siap Berkontribusi & Berkelanjutan
+        </span>
+        <h1 class="hero-headline">
+          Profesional Berdedikasi dalam <span>Operasional Ritel</span> & Kepemimpinan Tim
+        </h1>
+        <p class="hero-bio">
+          Memiliki rekam jejak terbukti dalam perkembangan karier yang cepat dari posisi Trainee hingga dipercaya menjadi <strong>Kepala Toko (Store Manager)</strong> dalam waktu kurang dari dua tahun. Terampil dalam manajemen operasional toko, administrasi keuangan (cash handling & report), pengawasan inventaris (stok opname), serta kepemimpinan tim untuk mencapai target omset perusahaan.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Hubungi Saya
+          </a>
+          <a href="#experience" class="btn btn-outline">
+            <i class="fa-solid fa-briefcase"></i> Lihat Pengalaman
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="fa-solid fa-briefcase"></i> Pengalaman Kerja
+        </h2>
+        <p class="section-subtitle">
+          Rekam jejak profesional di bidang operasional ritel dan layanan keuangan pembiayaan mikro
+        </p>
+      </div>
+
+      <div class="timeline">
+
+        <!-- PT Laskar Buah Corp -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <h3 class="timeline-role">Kepala Toko (Store Manager)</h3>
+              <span class="timeline-period">Okt 2025 – Jan 2026</span>
+            </div>
+            <div class="timeline-company"><i class="fa-solid fa-store"></i> PT Laskar Buah Corp</div>
+            <ul class="timeline-bullets">
+              <li>Memimpin dan mengelola seluruh kegiatan operasional toko sehari-hari untuk memastikan kelancaran bisnis.</li>
+              <li>Mengawasi, melatih, dan mengevaluasi kinerja staf (kasir dan pramuniaga) guna menjaga standar pelayanan tinggi.</li>
+              <li>Mengelola persediaan barang (inventory management), memastikan ketersediaan produk, dan meminimalisir penyusutan (stok opname).</li>
+              <li>Menganalisis laporan penjualan harian dan menyusun strategi peningkatan omset toko.</li>
+              <li>Menangani keluhan pelanggan tingkat lanjut dan memastikan setiap masalah terselesaikan dengan baik.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <h3 class="timeline-role">Kasir (Cashier)</h3>
+              <span class="timeline-period">Apr 2024 – Sep 2025</span>
+            </div>
+            <div class="timeline-company"><i class="fa-solid fa-cash-register"></i> PT Laskar Buah Corp</div>
+            <ul class="timeline-bullets">
+              <li>Memproses transaksi pembayaran tunai maupun non-tunai secara cepat, akurat, dan ramah.</li>
+              <li>Menyusun laporan penjualan harian dan melakukan pencocokan arus kas (cash opname) setiap pergantian shift.</li>
+              <li>Menjaga kebersihan dan kerapian area kasir serta kelengkapan alat pendukung transaksi POS.</li>
+              <li>Memberikan informasi produk, promo, dan program perusahaan secara rinci kepada pelanggan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <h3 class="timeline-role">Staff Trainee</h3>
+              <span class="timeline-period">Des 2023 – Mar 2024</span>
+            </div>
+            <div class="timeline-company"><i class="fa-solid fa-user-graduate"></i> PT Laskar Buah Corp</div>
+            <ul class="timeline-bullets">
+              <li>Mengikuti pelatihan intensif SOP perusahaan, pengenalan produk, dan tata cara pelayanan pelanggan.</li>
+              <li>Membantu tim operasional dalam penataan produk (display) serta menjaga kualitas dan kesegaran produk.</li>
+              <li>Beradaptasi cepat pada lingkungan ritel dinamis dan berhasil diangkat menjadi Staf Kasir.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PT PNM -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <h3 class="timeline-role">Account Officer (AO)</h3>
+              <span class="timeline-period">Nov 2023 – Des 2023</span>
+            </div>
+            <div class="timeline-company"><i class="fa-solid fa-hand-holding-dollar"></i> PT Permodalan Nasional Madani (PNM)</div>
+            <ul class="timeline-bullets">
+              <li>Melakukan sosialisasi dan pengenalan produk layanan pembiayaan mikro kepada calon nasabah di area tugas.</li>
+              <li>Membantu pendataan awal serta kelengkapan administrasi calon nasabah.</li>
+              <li>Memastikan kepatuhan terhadap prosedur perusahaan selama tahap awal orientasi dan perkenalan lapangan.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Organization Section -->
+    <section id="organization" class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="fa-solid fa-users"></i> Pengalaman Organisasi & Kepemimpinan
+        </h2>
+        <p class="section-subtitle">Pengabdian dan pengasuhan dalam lingkungan pendidikan</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <h3 class="timeline-role">Pengurus Asrama & Staf Pengajar</h3>
+              <span class="timeline-period">2019 – 2023</span>
+            </div>
+            <div class="timeline-company"><i class="fa-solid fa-mosque"></i> Pondok Pesantren Daruttauhid Al-Alawi | Senori, Tuban</div>
+            <ul class="timeline-bullets">
+              <li>Membimbing dan mengajar santri dalam kajian kitab kuning, tajwid, dan fiqih sesuai target pembelajaran.</li>
+              <li>Mengelola operasional harian asrama, penjadwalan, penegakan kedisiplinan, dan ketertiban santri.</li>
+              <li>Berperan sebagai mentor pengembangan karakter, kepemimpinan, dan memediasi penyelesaian masalah santri.</li>
+              <li>Berkolaborasi dengan pimpinan dan tim pengajar untuk kelancaran program pendidikan pesantren.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="fa-solid fa-list-check"></i> Keahlian (Skills)
+        </h2>
+        <p class="section-subtitle">Kompetensi utama dalam operasional ritel, keuangan, dan manajemen</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="skills-group">
+          <h3 class="skills-category"><i class="fa-solid fa-boxes-packing"></i> Manajemen & Operasional</h3>
+          <div class="skills-list">
+            <span class="skill-chip">Manajemen Operasional Ritel</span>
+            <span class="skill-chip">Manajemen Persediaan (Inventory)</span>
+            <span class="skill-chip">Stok Opname</span>
+            <span class="skill-chip">Kepemimpinan Tim</span>
+            <span class="skill-chip">Penyelesaian Masalah</span>
+            <span class="skill-chip">Kedisiplinan Waktu</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 class="skills-category"><i class="fa-solid fa-receipt"></i> Administrasi & Keuangan</h3>
+          <div class="skills-list">
+            <span class="skill-chip">Manajemen Kas (Cash Handling)</span>
+            <span class="skill-chip">Laporan Penjualan Harian</span>
+            <span class="skill-chip">Pengoperasian Mesin POS</span>
+            <span class="skill-chip">Cash Opname Shift</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 class="skills-category"><i class="fa-solid fa-comments"></i> Komunikasi & Pelayanan</h3>
+          <div class="skills-list">
+            <span class="skill-chip">Customer Service Excellent</span>
+            <span class="skill-chip">Komunikasi Interpersonal</span>
+            <span class="skill-chip">Kerja Sama Tim (Teamwork)</span>
+            <span class="skill-chip">Mentoring & Pembinaan</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 class="skills-category"><i class="fa-solid fa-bullhorn"></i> Penjualan & Merchandising</h3>
+          <div class="skills-list">
+            <span class="skill-chip">Pemasaran Daring (Digital)</span>
+            <span class="skill-chip">Promosi Produk</span>
+            <span class="skill-chip">Penataan Produk (Display)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <i class="fa-solid fa-graduation-cap"></i> Pendidikan
+        </h2>
+        <p class="section-subtitle">Latar belakang pendidikan formal dan keagamaan</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-book-quran"></i></div>
+          <div>
+            <h3 class="edu-title">Pondok Pesantren Daruttauhid Al-Alawi</h3>
+            <p class="edu-inst">Senori, Tuban</p>
+            <p class="edu-year">Pendidikan Agama Islam & Pembinaan Karakter (2019 – 2023)</p>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+          <div>
+            <h3 class="edu-title">SMK Miftahul Falah</h3>
+            <p class="edu-inst">Senori, Tuban</p>
+            <p class="edu-year">Bisnis Daring dan Pemasaran (BDP) (2019 – 2021)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="skills-group" style="text-align: center; padding: 2.5rem 1.5rem;">
+        <h2 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">Hubungi Saya</h2>
+        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Saya terbuka untuk peluang kerja di bidang Manajemen Operasional Ritel, Pelayanan Pelanggan, maupun Administrasi Keuangan.</p>
+        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <a href="mailto:faikohlf066@gmail.com" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Kirim Email</a>
+          <a href="https://wa.me/6285602301959" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Hubungi WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Siti Faikoh. Portofolio Sederhana GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const navLinks = document.getElementById('nav-links');
+      if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('show');
+          const icon = mobileMenuBtn.querySelector('i');
+          if (icon) {
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+          }
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navLinks.classList.remove('show');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (icon) {
+              icon.classList.add('fa-bars');
+              icon.classList.remove('fa-xmark');
+            }
+          });
+        });
+      }
+    });
+  </script>
+
+</body>
+
+</html>
